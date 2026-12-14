@@ -1,0 +1,14 @@
+case_id,title,entry,dependency_path,expected_behavior
+BG-V2-01,Alta ampliada hasta activa,BG1C0510,BG2C0510 → TC2C0010 (0563/0219) → QGDTCCT → BG2C0010 → BGDTGRC → PQ2C0010 opcional → YY2C0010 alta/cierre,Cuenta A y datos auxiliares; tarea cerrada; paquete opcional. Falla: rollback y registro AR separado.
+BG-V2-02,Conversión legacy,BG1C0430,CICS READ BGCVMAP (VSAM) → BG2C0430 opcional como consulta separada,Sólo mapeos activos; not found/rechazo; no altera saldos.
+BG-V2-03,Lanzamiento e impactación online,BP1C0010,BP2C0010 → BL2C0010 → BQ2C0010 → BO2C0010 (dinámico) → BG2C0150/0160/0170 → BA,"Referencia única, validación de código/importe, bloqueos; UOW única. Ante error rollback; BX incidencia aparte."
+BG-V2-04,Programar/cancelar traspaso,BG2C0630,BGDTVTP → BGJE0020,Alta pendiente P con origen/destino distintos e importe positivo; cancelación sólo P.
+BG-V2-05,Cadena batch de traspasos,BGJE0020,BG4CTR10 cursor → DD S1DQRAP0 → BPJE0020/BP3C0010 → BP4C0010 → BOJE0020/BO4C0010 → BG615A3 → BSJE0010,"Genera OPS vencidas; valida FB128; carga P; impacta saldos, movimientos y 4 patas contables; C y commit. Si falla, rollback y RC12; pendiente conservado."
+BG-V2-06,Bloqueos y chequeras,BQ2C0020/BQ2C0030,BQ_NOTICE / BQ_CHEQUE → BQ2C0010 → BP2C0010,"Alta/levantamiento, emisión/anulación; bloqueos activos no vencidos impiden lanzamiento."
+BG-V2-07,Incidencias,BX2C0010,BP1C0010 → BX_INCIDENT,Registro idempotente por referencia y cierre manual. No reintenta débito automáticamente.
+BG-V2-08,Paquetes de productos,PQ2C0010,PQ_PACKAGE → PQ_MEMBER → BG2C0510,Elegibilidad producto/paquete activo y alta/baja de membresía.
+BG-V2-09,Lista de tareas,YY2C0010,BG2C0510 → YY_TASK,"Alta, reasignación, cierre por propietario; cierre automático de alta ampliada."
+BG-V2-10,Títulos: liquidación,BE2C0010,BE_POSITION → BG2C0150 → BA,Débito para liquidación sintética; consultar posición BE2C0020. Invocador es responsable UOW.
+BG-V2-11,Banca telefónica,BT1C0010/BT1C0020,BG2C0020 / BP1C0010,Consulta de disponible y lanzamiento de orden.
+BG-V2-12,Basilea: exposición,BSJE0010,BS4C0010 → BG_ACCOUNT → BS_EXPOSURE,"Exposición simplificada sobre saldo negativo, ponderación ficticia; no cálculo regulatorio real."
+BG-V2-13,Consultas especializadas,BG2C0430...0620,BG_ACCOUNT / BG_MOVEMENT / BG_OWNER / BGDTGRC / AS_PRODUCT / BQ_NOTICE / BX_INCIDENT / PQ_MEMBER / YY_TASK,"Consulta de saldo, estados, fecha, titular, actividad, comisiones y conteos sin modificar datos."

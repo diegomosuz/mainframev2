@@ -1,0 +1,28 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. AI4C0010.
+      *Reporta clientes activos cuyo KYC ha vencido.
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       EXEC SQL INCLUDE SQLCA END-EXEC.
+       01 WS-COUNT PIC S9(9) COMP-5.
+       01 WS-NET PIC S9(13)V99 COMP-3.
+       PROCEDURE DIVISION.
+           MOVE ZERO TO RETURN-CODE.
+           EXEC SQL
+             SELECT COUNT( *)  INTO :WS-COUNT FROM SYNTH.AI_CUSTOMER
+           WHERE STATE='A' AND KYC_UNTIL<CURRENT DATE
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           DISPLAY "TOTAL=" WS-COUNT.
+           EXEC SQL COMMIT END-EXEC.
+           IF SQLCODE NOT = ZERO
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+           END-IF.
+           GOBACK.

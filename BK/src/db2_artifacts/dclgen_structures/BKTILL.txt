@@ -1,0 +1,14 @@
+      *DCLGEN SINTETICO - BK_TILL
+       EXEC SQL
+        DECLARE SYNTH.BK_TILL TABLE (
+        BRANCH_ID CHAR(4) NOT NULL,
+        CURRENCY CHAR(3) NOT NULL,
+        STATE CHAR(1) NOT NULL,
+        CASH DECIMAL(15,2) NOT NULL
+        )
+       END-EXEC.
+       01 DCL-BK-TILL.
+          05 BK-BRANCH-ID PIC X(4).
+          05 BK-CURRENCY PIC X(3).
+          05 BK-STATE PIC X(1).
+          05 BK-CASH PIC S9(13)V99 COMP-3.

@@ -1,0 +1,12 @@
+      *DCLGEN SINTETICO - BG_OWNER
+       EXEC SQL
+        DECLARE SYNTH.BG_OWNER TABLE (
+        ACCOUNT_ID CHAR(18) NOT NULL,
+        CUSTOMER_ID CHAR(12) NOT NULL,
+        STATE CHAR(1) NOT NULL
+        )
+       END-EXEC.
+       01 DCL-BG-OWNER.
+          05 BG-ACCOUNT-ID PIC X(18).
+          05 BG-CUSTOMER-ID PIC X(12).
+          05 BG-STATE PIC X(1).

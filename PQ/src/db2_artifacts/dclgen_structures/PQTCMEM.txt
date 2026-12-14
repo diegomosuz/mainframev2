@@ -1,0 +1,6 @@
+      *HOST STRUCTURE SINTETICA                                         00000010
+       01 DCL-PQ-MEMBER.                                                00000020
+          05 H-MEMB-ACCOUNT-ID PIC X(18).                               00000030
+          05 H-MEMB-PACKAGE-ID PIC X(6).                                00000040
+          05 H-MEMB-STATE PIC X(1).                                     00000050
+          05 H-MEMB-START-DATE PIC X(10).                               00000060

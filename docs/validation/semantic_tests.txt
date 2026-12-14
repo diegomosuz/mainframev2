@@ -1,0 +1,114 @@
+test_all_batches_empty_or_seed (test_semantics.TestBG.test_all_batches_empty_or_seed) ... ok
+test_aml_restriction (test_semantics.TestBG.test_aml_restriction) ... ok
+test_aml_threshold (test_semantics.TestBG.test_aml_threshold) ... ok
+test_card_blocks_closure (test_semantics.TestBG.test_card_blocks_closure) ... ok
+test_card_capture (test_semantics.TestBG.test_card_capture) ... ok
+test_cash (test_semantics.TestBG.test_cash) ... ok
+test_cash_rollback (test_semantics.TestBG.test_cash_rollback) ... ok
+test_change_branch (test_semantics.TestBG.test_change_branch) ... ok
+test_closure_and_terminal_state (test_semantics.TestBG.test_closure_and_terminal_state) ... ok
+test_closure_balance (test_semantics.TestBG.test_closure_balance) ... /mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f429db3d0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f97b0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f98a0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9990>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9a80>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9b70>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9e40>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9d50>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9f30>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_debit_credit_accounting (test_semantics.TestBG.test_debit_credit_accounting) ... ok
+test_dormancy (test_semantics.TestBG.test_dormancy) ... ok
+test_duplicate_rollback (test_semantics.TestBG.test_duplicate_rollback) ... ok
+test_extract_and_recon (test_semantics.TestBG.test_extract_and_recon) ... ok
+test_fee (test_semantics.TestBG.test_fee) ... ok
+test_hold_capture (test_semantics.TestBG.test_hold_capture) ... ok
+test_hold_expiry (test_semantics.TestBG.test_hold_expiry) ... ok
+test_hold_wrong_amount (test_semantics.TestBG.test_hold_wrong_amount) ... ok
+test_inactive_product (test_semantics.TestBG.test_inactive_product) ... ok
+test_insufficient_rollback (test_semantics.TestBG.test_insufficient_rollback) ... ok
+test_kyc_expired (test_semantics.TestBG.test_kyc_expired) ... ok
+test_kyc_inactive (test_semantics.TestBG.test_kyc_inactive) ... ok
+test_limit (test_semantics.TestBG.test_limit) ... ok
+test_loan_blocks_closure (test_semantics.TestBG.test_loan_blocks_closure) ... ok
+test_loan_payment (test_semantics.TestBG.test_loan_payment) ... ok
+test_open_and_read (test_semantics.TestBG.test_open_and_read) ... ok
+test_overdraft (test_semantics.TestBG.test_overdraft) ... ok
+test_owner (test_semantics.TestBG.test_owner) ... ok
+test_product_limit (test_semantics.TestBG.test_product_limit) ... ok
+test_release_blocked (test_semantics.TestBG.test_release_blocked) ... ok
+test_reverse_once (test_semantics.TestBG.test_reverse_once) ... ok
+test_transfer (test_semantics.TestBG.test_transfer) ... ok
+test_transfer_rollback (test_semantics.TestBG.test_transfer_rollback) ... /mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f429db4c0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f429db790>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f429db5b0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427f9120>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fa7a0>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fac50>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fad40>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fa980>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427faa70>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427faf20>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fae30>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fb100>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/altamira-sintetico/tests/semantic_engine.py:80: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0f427fb010>
+  d.update(zip(into,row))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_transfer_same_account (test_semantics.TestBG.test_transfer_same_account) ... ok
+test_unauthorized (test_semantics.TestBG.test_unauthorized) ... ok
+test_ac_admin (test_semantics.TestOtherApps.test_ac_admin) ... ok
+test_accounting_queries_and_archive (test_semantics.TestOtherApps.test_accounting_queries_and_archive) ... ok
+test_aml_lifecycle (test_semantics.TestOtherApps.test_aml_lifecycle) ... ok
+test_audit_read (test_semantics.TestOtherApps.test_audit_read) ... ok
+test_cash_lifecycle (test_semantics.TestOtherApps.test_cash_lifecycle) ... ok
+test_currency_mismatch (test_semantics.TestOtherApps.test_currency_mismatch) ... ok
+test_customer_lifecycle (test_semantics.TestOtherApps.test_customer_lifecycle) ... ok
+test_product_lifecycle (test_semantics.TestOtherApps.test_product_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.262s
+
+OK

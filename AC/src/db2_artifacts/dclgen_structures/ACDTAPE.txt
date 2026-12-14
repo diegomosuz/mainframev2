@@ -1,0 +1,14 @@
+      *DCLGEN SINTETICO - AC_FACULTY
+       EXEC SQL
+        DECLARE SYNTH.AC_FACULTY TABLE (
+        USER_ID CHAR(8) NOT NULL,
+        OP_CODE CHAR(4) NOT NULL,
+        BRANCH_ID CHAR(4) NOT NULL,
+        STATE CHAR(1) NOT NULL
+        )
+       END-EXEC.
+       01 DCL-AC-FACULTY.
+          05 AC-USER-ID PIC X(8).
+          05 AC-OP-CODE PIC X(4).
+          05 AC-BRANCH-ID PIC X(4).
+          05 AC-STATE PIC X(1).

@@ -1,0 +1,10 @@
+      *HOST STRUCTURE SINTETICA                                         00000010
+       01 DCL-BGDTVTP.                                                  00000020
+          05 H-BGDT-REF-ID PIC X(24).                                   00000030
+          05 H-BGDT-ACCOUNT-ID PIC X(18).                               00000040
+          05 H-BGDT-TARGET-ID PIC X(18).                                00000050
+          05 H-BGDT-CURRENCY PIC X(3).                                  00000060
+          05 H-BGDT-AMOUNT PIC S9(13)V99 COMP-3.                        00000070
+          05 H-BGDT-CODE PIC X(6).                                      00000080
+          05 H-BGDT-VALUE-DATE PIC X(10).                               00000090
+          05 H-BGDT-STATE PIC X(1).                                     00000100

@@ -1,0 +1,16 @@
+      *DCLGEN SINTETICO - AC_AUDIT
+       EXEC SQL
+        DECLARE SYNTH.AC_AUDIT TABLE (
+        REF_ID CHAR(24) NOT NULL,
+        OP_CODE CHAR(4) NOT NULL,
+        USER_ID CHAR(8) NOT NULL,
+        ACCOUNT_ID CHAR(18) NOT NULL,
+        EVENT_DATE DATE NOT NULL
+        )
+       END-EXEC.
+       01 DCL-AC-AUDIT.
+          05 AC-REF-ID PIC X(24).
+          05 AC-OP-CODE PIC X(4).
+          05 AC-USER-ID PIC X(8).
+          05 AC-ACCOUNT-ID PIC X(18).
+          05 AC-EVENT-DATE PIC X(10).

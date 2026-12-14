@@ -1,0 +1,84 @@
+app,key,transaction,service,validator,dao,write,terminal,title
+AC,ac_auth,,AC2C0010,AC7C0010,AC2C1010,False,False,Validar facultad
+AC,ac_grant,AC02,AC2C0020,AC7C0020,AC2C1020,True,True,Otorgar facultad
+AC,ac_revoke,AC03,AC2C0030,AC7C0030,AC2C1030,True,True,Revocar facultad
+AC,ac_audit,,AC2C0040,AC7C0040,AC2C1040,True,False,Registrar auditoría funcional
+AC,ac_auditread,AC05,AC2C0050,AC7C0050,AC2C1050,False,True,Consultar auditoría
+AI,ai_validate,,AI2C0010,AI7C0010,AI2C1010,False,False,Validar cliente/KYC
+AI,ai_create,AI02,AI2C0020,AI7C0020,AI2C1020,True,True,Alta de cliente
+AI,ai_renew,AI03,AI2C0030,AI7C0030,AI2C1030,True,True,Renovar KYC
+AI,ai_suspend,AI04,AI2C0040,AI7C0040,AI2C1040,True,True,Suspender cliente
+AI,ai_read,AI05,AI2C0050,AI7C0050,AI2C1050,False,True,Consultar cliente
+AI,ai_reactivate,AI06,AI2C0060,AI7C0060,AI2C1060,True,True,Reactivar cliente
+AL,al_screen,,AL2C0010,AL7C0010,AL2C1010,False,False,Evaluar restricción
+AL,al_add,AL02,AL2C0020,AL7C0020,AL2C1020,True,True,Alta de restricción
+AL,al_release,AL03,AL2C0030,AL7C0030,AL2C1030,True,True,Levantar restricción
+AL,al_restrict,AL04,AL2C0040,AL7C0040,AL2C1040,True,True,Reactivar restricción
+AL,al_event,AL05,AL2C0050,AL7C0050,AL2C1050,True,True,Registrar evento
+AS,as_validate,,AS2C0010,AS7C0010,AS2C1010,False,False,Validar producto
+AS,as_create,AS02,AS2C0020,AS7C0020,AS2C1020,True,True,Alta producto
+AS,as_change,AS03,AS2C0030,AS7C0030,AS2C1030,True,True,Modificar parámetros
+AS,as_disable,AS04,AS2C0040,AS7C0040,AS2C1040,True,True,Desactivar producto
+AS,as_enable,AS05,AS2C0050,AS7C0050,AS2C1050,True,True,Reactivar producto
+BA,ba_post,,BA2C0010,BA7C0010,BA2C1010,True,False,Contabilizar movimiento
+BA,ba_check,BA02,BA2C0020,BA7C0020,BA2C1020,False,True,Verificar asiento
+BA,ba_total,BA03,BA2C0030,BA7C0030,BA2C1030,False,True,Consultar saldo contable
+BA,ba_trial,BA04,BA2C0040,BA7C0040,BA2C1040,False,True,Consultar balance de comprobación
+BA,ba_count,BA05,BA2C0050,BA7C0050,BA2C1050,False,True,Contar partidas
+AM,am_guard,,AM2C0010,AM7C0010,AM2C1010,False,False,Verificar tarjetas pendientes
+AM,am_issue,AM02,AM2C0020,AM7C0020,AM2C1020,True,True,Emitir tarjeta
+AM,am_block,AM03,AM2C0030,AM7C0030,AM2C1030,True,True,Bloquear tarjeta
+AM,am_cancel,AM04,AM2C0040,AM7C0040,AM2C1040,True,True,Cancelar tarjeta
+AM,am_purchase,AM05,AM2C0050,AM7C0050,AM2C1050,True,True,Autorizar compra
+AM,am_capture,AM06,AM2C0060,AM7C0060,AM2C1060,True,True,Capturar compra
+AM,am_release,AM07,AM2C0070,AM7C0070,AM2C1070,True,True,Anular autorización
+AP,ap_guard,,AP2C0010,AP7C0010,AP2C1010,False,False,Verificar préstamos vigentes
+AP,ap_disburse,AP02,AP2C0020,AP7C0020,AP2C1020,True,True,Desembolsar préstamo
+AP,ap_pay,AP03,AP2C0030,AP7C0030,AP2C1030,True,True,Pagar cuota
+AP,ap_read,AP04,AP2C0040,AP7C0040,AP2C1040,False,True,Consultar préstamo
+AP,ap_paymentread,AP05,AP2C0050,AP7C0050,AP2C1050,False,True,Consultar pago
+B1,b1_read,B101,B12C0010,B17C0010,B12C1010,False,True,Consultar archivo contable
+B1,b1_export,B102,B12C0020,B17C0020,B12C1020,True,True,Solicitar exportación
+B1,b1_status,B103,B12C0030,B17C0030,B12C1030,False,True,Consultar exportación
+B1,b1_cancel,B104,B12C0040,B17C0040,B12C1040,True,True,Cancelar exportación
+B1,b1_count,B105,B12C0050,B17C0050,B12C1050,False,True,Contar partidas históricas
+BY,by_transfer,BY01,BY2C0010,BY7C0010,BY2C1010,True,True,Transferir por banca electrónica
+BY,by_complete,,BY2C0020,BY7C0020,BY2C1020,True,False,Confirmar transferencia
+BY,by_read,BY03,BY2C0030,BY7C0030,BY2C1030,False,True,Consultar transferencia
+BY,by_balance,BY04,BY2C0040,BY7C0040,,False,True,Consultar saldo digital
+BY,by_statement,BY05,BY2C0050,BY7C0050,,True,True,Solicitar estado de cuenta digital
+BK,bk_open,BK01,BK2C0010,BK7C0010,BK2C1010,True,True,Abrir caja
+BK,bk_deposit,BK02,BK2C0020,BK7C0020,BK2C1020,True,True,Depósito en efectivo
+BK,bk_withdraw,BK03,BK2C0030,BK7C0030,BK2C1030,True,True,Retiro en efectivo
+BK,bk_read,BK04,BK2C0040,BK7C0040,BK2C1040,False,True,Consultar caja
+BK,bk_close,BK05,BK2C0050,BK7C0050,BK2C1050,True,True,Cerrar caja
+BK,bk_reopen,BK06,BK2C0060,BK7C0060,BK2C1060,True,True,Reabrir caja
+BG,bg_open,BG01,BG2C0010,BG7C0010,BG2C1010,True,True,Alta de cuenta
+BG,bg_read,BG02,BG2C0020,BG7C0020,BG2C1020,False,True,Consultar cuenta y saldos
+BG,bg_active,,BG2C0030,BG7C0030,BG2C1030,False,False,Validar cuenta operativa
+BG,bg_owner,,BG2C0040,BG7C0040,BG2C1040,False,False,Validar titularidad
+BG,bg_change,BG05,BG2C0050,BG7C0050,BG2C1050,True,True,Modificar datos de cuenta
+BG,bg_block,BG06,BG2C0060,BG7C0060,BG2C1060,True,True,Bloquear cuenta
+BG,bg_unblock,BG07,BG2C0070,BG7C0070,BG2C1070,True,True,Desbloquear cuenta
+BG,bg_dormant,BG08,BG2C0080,BG7C0080,BG2C1080,True,True,Marcar cuenta inactiva
+BG,bg_reactivate,BG09,BG2C0090,BG7C0090,BG2C1090,True,True,Reactivar cuenta inactiva
+BG,bg_lock,,BG2C0100,BG7C0100,BG2C1100,False,False,Bloquear fila para mantenimiento
+BG,bg_close,BG11,BG2C0110,BG7C0110,BG2C1110,True,True,Baja lógica de cuenta
+BG,bg_addowner,BG12,BG2C0120,BG7C0120,BG2C1120,True,True,Alta de cotitular
+BG,bg_removeowner,BG13,BG2C0130,BG7C0130,BG2C1130,True,True,Baja de cotitular
+BG,bg_restoreowner,BG14,BG2C0140,BG7C0140,BG2C1140,True,True,Reactivar cotitular
+BG,bg_debit,BG15,BG2C0150,BG7C0150,BG2C1150,True,True,Débito en cuenta
+BG,bg_credit,BG16,BG2C0160,BG7C0160,BG2C1160,True,True,Crédito en cuenta
+BG,bg_transfer,BG17,BG2C0170,BG7C0170,,True,True,Transferencia entre cuentas
+BG,bg_hold,BG18,BG2C0180,BG7C0180,BG2C1180,True,True,Constituir retención
+BG,bg_release,BG19,BG2C0190,BG7C0190,BG2C1190,True,True,Liberar retención
+BG,bg_capture,BG20,BG2C0200,BG7C0200,BG2C1200,True,True,Consumir retención
+BG,bg_reverse,BG21,BG2C0210,BG7C0210,BG2C1210,True,True,Reversar débito
+BG,bg_movement,BG22,BG2C0220,BG7C0220,BG2C1220,False,True,Consultar movimiento
+BG,bg_holdread,BG23,BG2C0230,BG7C0230,BG2C1230,False,True,Consultar retención
+BG,bg_limit,BG24,BG2C0240,BG7C0240,BG2C1240,True,True,Modificar sobregiro contractual
+BG,bg_fee,BG25,BG2C0250,BG7C0250,,True,True,Cobrar comisión parametrizada
+BG,bg_statement,BG26,BG2C0260,BG7C0260,BG2C1260,True,True,Solicitar estado de cuenta
+BG,bg_statementread,BG27,BG2C0270,BG7C0270,BG2C1270,False,True,Consultar estado de solicitud
+BG,bg_snapshot,BG28,BG2C0280,BG7C0280,BG2C1280,False,True,Consultar saldo histórico
+BG,bg_recon,BG29,BG2C0290,BG7C0290,BG2C1290,False,True,Consultar diferencia de conciliación

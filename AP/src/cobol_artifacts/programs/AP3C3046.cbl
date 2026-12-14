@@ -1,0 +1,1506 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. AP3C3046.
+      *ALTAMIRA LAB - MATRIZ SINTETICA DE CUOTA
+      *VARIANTE VOLUMETRICA / NO REGLA PRODUCTIVA
+      *COBOL OBJETIVO 4.2
+      *2026-12-14 ALTA MATRIZ PARAMETRICA
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 WS-RESP PIC S9(9) COMP.
+       01 WS-LENGTH PIC S9(4) COMP.
+       COPY APNC3046.
+       01 WS-PGM PIC X(8).
+       LINKAGE SECTION.
+       01 DFHCOMMAREA.
+          COPY ARNC0100.
+       PROCEDURE DIVISION USING DFHCOMMAREA.
+           MOVE '000000' TO VP-RESULT
+           MOVE ZERO TO VP-RATE
+           IF VP-POLICY = SPACES
+               MOVE 'AP003046' TO VP-POLICY
+           END-IF
+           IF VP-AMOUNT < ZERO
+               MOVE 'VP0001' TO VP-RESULT
+               GOBACK
+           END-IF
+           PERFORM 1000-DECISION
+           IF VP-RESULT NOT = '000000' GOBACK END-IF
+           CALL 'AP4C3046' USING DFHCOMMAREA
+           IF VP-RESULT NOT = '000000' GOBACK END-IF
+           GOBACK.
+       1000-DECISION.
+           EVALUATE VP-SEGMENT
+             WHEN 001
+               MOVE 598 TO WS-MIN
+               MOVE 53380 TO WS-MAX
+               MOVE 0.1322 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 002
+               MOVE 605 TO WS-MIN
+               MOVE 53424 TO WS-MAX
+               MOVE 0.1333 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 003
+               MOVE 612 TO WS-MIN
+               MOVE 53468 TO WS-MAX
+               MOVE 0.1344 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 004
+               MOVE 619 TO WS-MIN
+               MOVE 53512 TO WS-MAX
+               MOVE 0.1355 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 005
+               MOVE 626 TO WS-MIN
+               MOVE 53556 TO WS-MAX
+               MOVE 0.1366 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 006
+               MOVE 633 TO WS-MIN
+               MOVE 53600 TO WS-MAX
+               MOVE 0.1377 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 007
+               MOVE 640 TO WS-MIN
+               MOVE 53644 TO WS-MAX
+               MOVE 0.1388 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 008
+               MOVE 647 TO WS-MIN
+               MOVE 53688 TO WS-MAX
+               MOVE 0.1399 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 009
+               MOVE 654 TO WS-MIN
+               MOVE 53732 TO WS-MAX
+               MOVE 0.1410 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 010
+               MOVE 661 TO WS-MIN
+               MOVE 53776 TO WS-MAX
+               MOVE 0.1421 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 011
+               MOVE 668 TO WS-MIN
+               MOVE 53820 TO WS-MAX
+               MOVE 0.1432 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 012
+               MOVE 675 TO WS-MIN
+               MOVE 53864 TO WS-MAX
+               MOVE 0.1443 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 013
+               MOVE 682 TO WS-MIN
+               MOVE 53908 TO WS-MAX
+               MOVE 0.1454 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 014
+               MOVE 689 TO WS-MIN
+               MOVE 53952 TO WS-MAX
+               MOVE 0.1465 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 015
+               MOVE 696 TO WS-MIN
+               MOVE 53996 TO WS-MAX
+               MOVE 0.1476 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 016
+               MOVE 703 TO WS-MIN
+               MOVE 54040 TO WS-MAX
+               MOVE 0.1487 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 017
+               MOVE 710 TO WS-MIN
+               MOVE 54084 TO WS-MAX
+               MOVE 0.1498 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 018
+               MOVE 717 TO WS-MIN
+               MOVE 54128 TO WS-MAX
+               MOVE 0.1509 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 019
+               MOVE 724 TO WS-MIN
+               MOVE 54172 TO WS-MAX
+               MOVE 0.1520 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 020
+               MOVE 731 TO WS-MIN
+               MOVE 54216 TO WS-MAX
+               MOVE 0.1531 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 021
+               MOVE 738 TO WS-MIN
+               MOVE 54260 TO WS-MAX
+               MOVE 0.1542 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 022
+               MOVE 745 TO WS-MIN
+               MOVE 54304 TO WS-MAX
+               MOVE 0.1553 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 023
+               MOVE 752 TO WS-MIN
+               MOVE 54348 TO WS-MAX
+               MOVE 0.1564 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 024
+               MOVE 759 TO WS-MIN
+               MOVE 54392 TO WS-MAX
+               MOVE 0.1575 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 025
+               MOVE 766 TO WS-MIN
+               MOVE 54436 TO WS-MAX
+               MOVE 0.1586 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 026
+               MOVE 773 TO WS-MIN
+               MOVE 54480 TO WS-MAX
+               MOVE 0.1597 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 027
+               MOVE 780 TO WS-MIN
+               MOVE 54524 TO WS-MAX
+               MOVE 0.1608 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 028
+               MOVE 787 TO WS-MIN
+               MOVE 54568 TO WS-MAX
+               MOVE 0.1619 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 029
+               MOVE 794 TO WS-MIN
+               MOVE 54612 TO WS-MAX
+               MOVE 0.1630 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 030
+               MOVE 801 TO WS-MIN
+               MOVE 54656 TO WS-MAX
+               MOVE 0.1641 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 031
+               MOVE 808 TO WS-MIN
+               MOVE 54700 TO WS-MAX
+               MOVE 0.1652 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 032
+               MOVE 815 TO WS-MIN
+               MOVE 54744 TO WS-MAX
+               MOVE 0.1663 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 033
+               MOVE 822 TO WS-MIN
+               MOVE 54788 TO WS-MAX
+               MOVE 0.1674 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 034
+               MOVE 829 TO WS-MIN
+               MOVE 54832 TO WS-MAX
+               MOVE 0.1685 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 035
+               MOVE 836 TO WS-MIN
+               MOVE 54876 TO WS-MAX
+               MOVE 0.1696 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 036
+               MOVE 843 TO WS-MIN
+               MOVE 54920 TO WS-MAX
+               MOVE 0.1707 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 037
+               MOVE 850 TO WS-MIN
+               MOVE 54964 TO WS-MAX
+               MOVE 0.1718 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 038
+               MOVE 857 TO WS-MIN
+               MOVE 55008 TO WS-MAX
+               MOVE 0.1729 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 039
+               MOVE 864 TO WS-MIN
+               MOVE 55052 TO WS-MAX
+               MOVE 0.1740 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 040
+               MOVE 871 TO WS-MIN
+               MOVE 55096 TO WS-MAX
+               MOVE 0.1751 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 041
+               MOVE 878 TO WS-MIN
+               MOVE 55140 TO WS-MAX
+               MOVE 0.1762 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 042
+               MOVE 885 TO WS-MIN
+               MOVE 55184 TO WS-MAX
+               MOVE 0.1773 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 043
+               MOVE 892 TO WS-MIN
+               MOVE 55228 TO WS-MAX
+               MOVE 0.1784 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 044
+               MOVE 899 TO WS-MIN
+               MOVE 55272 TO WS-MAX
+               MOVE 0.1795 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 045
+               MOVE 906 TO WS-MIN
+               MOVE 55316 TO WS-MAX
+               MOVE 0.1806 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 046
+               MOVE 913 TO WS-MIN
+               MOVE 55360 TO WS-MAX
+               MOVE 0.1817 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 047
+               MOVE 920 TO WS-MIN
+               MOVE 55404 TO WS-MAX
+               MOVE 0.1828 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 048
+               MOVE 927 TO WS-MIN
+               MOVE 55448 TO WS-MAX
+               MOVE 0.1839 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 049
+               MOVE 934 TO WS-MIN
+               MOVE 55492 TO WS-MAX
+               MOVE 0.1850 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 050
+               MOVE 941 TO WS-MIN
+               MOVE 55536 TO WS-MAX
+               MOVE 0.1861 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 051
+               MOVE 948 TO WS-MIN
+               MOVE 55580 TO WS-MAX
+               MOVE 0.1872 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 052
+               MOVE 955 TO WS-MIN
+               MOVE 55624 TO WS-MAX
+               MOVE 0.1883 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 053
+               MOVE 962 TO WS-MIN
+               MOVE 55668 TO WS-MAX
+               MOVE 0.1894 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 054
+               MOVE 969 TO WS-MIN
+               MOVE 55712 TO WS-MAX
+               MOVE 0.1905 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 055
+               MOVE 976 TO WS-MIN
+               MOVE 55756 TO WS-MAX
+               MOVE 0.1916 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 056
+               MOVE 983 TO WS-MIN
+               MOVE 55800 TO WS-MAX
+               MOVE 0.1927 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 057
+               MOVE 990 TO WS-MIN
+               MOVE 55844 TO WS-MAX
+               MOVE 0.1938 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 058
+               MOVE 997 TO WS-MIN
+               MOVE 55888 TO WS-MAX
+               MOVE 0.1949 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 059
+               MOVE 4 TO WS-MIN
+               MOVE 54932 TO WS-MAX
+               MOVE 0.1960 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 060
+               MOVE 11 TO WS-MIN
+               MOVE 54976 TO WS-MAX
+               MOVE 0.1971 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 061
+               MOVE 18 TO WS-MIN
+               MOVE 55020 TO WS-MAX
+               MOVE 0.1982 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 062
+               MOVE 25 TO WS-MIN
+               MOVE 55064 TO WS-MAX
+               MOVE 0.1993 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 063
+               MOVE 32 TO WS-MIN
+               MOVE 55108 TO WS-MAX
+               MOVE 0.2004 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 064
+               MOVE 39 TO WS-MIN
+               MOVE 55152 TO WS-MAX
+               MOVE 0.2015 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 065
+               MOVE 46 TO WS-MIN
+               MOVE 55196 TO WS-MAX
+               MOVE 0.2026 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 066
+               MOVE 53 TO WS-MIN
+               MOVE 55240 TO WS-MAX
+               MOVE 0.2037 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 067
+               MOVE 60 TO WS-MIN
+               MOVE 55284 TO WS-MAX
+               MOVE 0.2048 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 068
+               MOVE 67 TO WS-MIN
+               MOVE 55328 TO WS-MAX
+               MOVE 0.2059 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 069
+               MOVE 74 TO WS-MIN
+               MOVE 55372 TO WS-MAX
+               MOVE 0.2070 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 070
+               MOVE 81 TO WS-MIN
+               MOVE 55416 TO WS-MAX
+               MOVE 0.2081 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 071
+               MOVE 88 TO WS-MIN
+               MOVE 55460 TO WS-MAX
+               MOVE 0.2092 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 072
+               MOVE 95 TO WS-MIN
+               MOVE 55504 TO WS-MAX
+               MOVE 0.2103 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 073
+               MOVE 102 TO WS-MIN
+               MOVE 55548 TO WS-MAX
+               MOVE 0.2114 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 074
+               MOVE 109 TO WS-MIN
+               MOVE 55592 TO WS-MAX
+               MOVE 0.2125 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 075
+               MOVE 116 TO WS-MIN
+               MOVE 55636 TO WS-MAX
+               MOVE 0.2136 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 076
+               MOVE 123 TO WS-MIN
+               MOVE 55680 TO WS-MAX
+               MOVE 0.2147 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 077
+               MOVE 130 TO WS-MIN
+               MOVE 55724 TO WS-MAX
+               MOVE 0.2158 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 078
+               MOVE 137 TO WS-MIN
+               MOVE 55768 TO WS-MAX
+               MOVE 0.2169 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 079
+               MOVE 144 TO WS-MIN
+               MOVE 55812 TO WS-MAX
+               MOVE 0.2180 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 080
+               MOVE 151 TO WS-MIN
+               MOVE 55856 TO WS-MAX
+               MOVE 0.2191 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 081
+               MOVE 158 TO WS-MIN
+               MOVE 55900 TO WS-MAX
+               MOVE 0.2202 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 082
+               MOVE 165 TO WS-MIN
+               MOVE 55944 TO WS-MAX
+               MOVE 0.2213 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 083
+               MOVE 172 TO WS-MIN
+               MOVE 55988 TO WS-MAX
+               MOVE 0.2224 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 084
+               MOVE 179 TO WS-MIN
+               MOVE 56032 TO WS-MAX
+               MOVE 0.2235 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 085
+               MOVE 186 TO WS-MIN
+               MOVE 56076 TO WS-MAX
+               MOVE 0.2246 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 086
+               MOVE 193 TO WS-MIN
+               MOVE 56120 TO WS-MAX
+               MOVE 0.2257 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 087
+               MOVE 200 TO WS-MIN
+               MOVE 56164 TO WS-MAX
+               MOVE 0.2268 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 088
+               MOVE 207 TO WS-MIN
+               MOVE 56208 TO WS-MAX
+               MOVE 0.2279 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 089
+               MOVE 214 TO WS-MIN
+               MOVE 56252 TO WS-MAX
+               MOVE 0.2290 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 090
+               MOVE 221 TO WS-MIN
+               MOVE 56296 TO WS-MAX
+               MOVE 0.2301 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 091
+               MOVE 228 TO WS-MIN
+               MOVE 56340 TO WS-MAX
+               MOVE 0.2312 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 092
+               MOVE 235 TO WS-MIN
+               MOVE 56384 TO WS-MAX
+               MOVE 0.2323 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 093
+               MOVE 242 TO WS-MIN
+               MOVE 56428 TO WS-MAX
+               MOVE 0.2334 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 094
+               MOVE 249 TO WS-MIN
+               MOVE 56472 TO WS-MAX
+               MOVE 0.2345 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 095
+               MOVE 256 TO WS-MIN
+               MOVE 56516 TO WS-MAX
+               MOVE 0.2356 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 096
+               MOVE 263 TO WS-MIN
+               MOVE 56560 TO WS-MAX
+               MOVE 0.2367 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 097
+               MOVE 270 TO WS-MIN
+               MOVE 56604 TO WS-MAX
+               MOVE 0.2378 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 098
+               MOVE 277 TO WS-MIN
+               MOVE 56648 TO WS-MAX
+               MOVE 0.2389 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 099
+               MOVE 284 TO WS-MIN
+               MOVE 56692 TO WS-MAX
+               MOVE 0.2400 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 100
+               MOVE 291 TO WS-MIN
+               MOVE 56736 TO WS-MAX
+               MOVE 0.2411 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 101
+               MOVE 298 TO WS-MIN
+               MOVE 56780 TO WS-MAX
+               MOVE 0.2422 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 102
+               MOVE 305 TO WS-MIN
+               MOVE 56824 TO WS-MAX
+               MOVE 0.2433 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 103
+               MOVE 312 TO WS-MIN
+               MOVE 56868 TO WS-MAX
+               MOVE 0.2444 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'D'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 104
+               MOVE 319 TO WS-MIN
+               MOVE 56912 TO WS-MAX
+               MOVE 0.2455 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'S'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN 105
+               MOVE 326 TO WS-MIN
+               MOVE 56956 TO WS-MAX
+               MOVE 0.2466 TO WS-RATE
+               IF VP-STATE NOT = 'A'
+                   MOVE 'VP0002' TO VP-RESULT
+               ELSE IF VP-CHANNEL NOT = 'T'
+                   MOVE 'VP0003' TO VP-RESULT
+               ELSE IF VP-AMOUNT < WS-MIN
+                    OR VP-AMOUNT > WS-MAX
+                   MOVE 'VP0004' TO VP-RESULT
+               ELSE
+                   MOVE WS-RATE TO VP-RATE
+               END-IF END-IF END-IF
+             WHEN OTHER
+               MOVE 'VP0006' TO VP-RESULT
+           END-EVALUATE.

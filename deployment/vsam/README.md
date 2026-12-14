@@ -1,0 +1,1 @@
+Datos ficticios de conversión VSAM. Registros de 37 bytes (sin LF): clave legacy X(18), cuenta Altamira X(18), estado X. Transferir en modo adecuado a EBCDIC/FB según el sitio. BG043U3 define el cluster; la carga real requiere IDCAMS REPRO y adaptación del entorno.

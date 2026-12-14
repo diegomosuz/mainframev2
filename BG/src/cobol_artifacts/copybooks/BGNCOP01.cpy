@@ -1,0 +1,9 @@
+      *REGISTRO SECUENCIAL OPS (CAMPO FISICO FIJO, 128 BYTES)
+          05 FR-REF PIC X(24).
+          05 FR-ACCOUNT PIC X(18).
+          05 FR-TARGET PIC X(18).
+          05 FR-CURRENCY PIC X(3).
+          05 FR-AMOUNT PIC 9(13)V99.
+          05 FR-CODE PIC X(6).
+          05 FR-DATE PIC X(10).
+          05 FR-FILLER PIC X(34).

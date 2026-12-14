@@ -1,0 +1,25 @@
+﻿folder,member_prefix,type,parent_catalog,description,provenance
+BG,BG,Aplicación,BG(1),Cuentas,OBSERVADO
+BL,BL,Módulo,BG(1),Sistema de código de operación,OBSERVADO
+BO,BO,Módulo,BG(1),Impactación de OPS,OBSERVADO
+BP,BP,Módulo,BG(1),Lanzamiento de OPS,OBSERVADO
+BQ,BQ,Módulo,BG(1),Bloqueos - avisos (chequeras),OBSERVADO
+BX,BX,Módulo,BG(1),Tratamiento de incidencias (partidas pendientes),OBSERVADO
+PQ,PQ,Módulo,BG(1),Paquetes de productos,OBSERVADO
+YY,YY,Módulo,BG(1),Lista de tareas,OBSERVADO
+AC,AC,Aplicación,AC,Administración corporativa y facultades,SINTETICO / NO CONFIRMADO
+AI,AI,Aplicación,AI,Identidades y clientes,SINTETICO / NO CONFIRMADO
+AL,AL,Aplicación,AL,Alertas y listas,SINTETICO / NO CONFIRMADO
+AM,AM,Aplicación,AM,Medios de pago,SINTETICO / NO CONFIRMADO
+AP,AP,Aplicación,AP,Préstamos,SINTETICO / NO CONFIRMADO
+AS,AS,Aplicación,AS,Productos y servicios,SINTETICO / NO CONFIRMADO
+BA(1),B1,Aplicación,BA(1),Archivo contable histórico,SINTETICO / NO CONFIRMADO
+BA,BA,Aplicación,BA,Contabilidad,SINTETICO / NO CONFIRMADO
+BE,BE,Aplicación,BE,Títulos,OBSERVADO
+BK,BK,Aplicación,BK,Caja y tesorería,SINTETICO / NO CONFIRMADO
+BS,BS,Aplicación,BS,Basilea Service System,OBSERVADO
+BT(1),BT,Aplicación,BT(1),Banca telefónica,OBSERVADO
+BY,BY,Aplicación,BY,Business Transfers,OBSERVADO
+TC,TC,Aplicación,TC,Tablas corporativas,OBSERVADO
+AR,AR,Infraestructura,AR,Arquitectura técnica (alias elegido),SINTETICO / NO CONFIRMADO
+QG,QG,Aplicación,QG,Auxiliar (nombre funcional desconocido),SINTETICO / NO CONFIRMADO

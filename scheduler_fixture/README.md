@@ -1,0 +1,2 @@
+# Fixtures de planificación
+No son archivos extraídos del banco ni exportaciones válidas de fabricante. El JSON modela una cadena sintética vigente; SSL es una representación histórica deliberadamente divergente. Los edges por JCL/dataset siguen siendo inferidos. La cadena histórica omite BPJE0020 y BSJE0010; no sustituye la vigente. En el caso real la reunión indica migración Jobtrack → Control-M y falta de exportación.

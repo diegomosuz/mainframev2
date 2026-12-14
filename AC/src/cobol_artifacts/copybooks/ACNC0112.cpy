@@ -1,0 +1,2 @@
+       01 WS-SQL-STATUS.
+          05 WS-COUNT PIC S9(9) COMP-5.

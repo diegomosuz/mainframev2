@@ -1,0 +1,32 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. B14C0010.
+      *Replica partidas con antigüedad superior a 90 días sin purgar
+      *BA; evita duplicados.
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       EXEC SQL INCLUDE SQLCA END-EXEC.
+       01 WS-COUNT PIC S9(9) COMP-5.
+       01 WS-NET PIC S9(13)V99 COMP-3.
+       PROCEDURE DIVISION.
+           MOVE ZERO TO RETURN-CODE.
+           EXEC SQL
+             INSERT INTO SYNTH.B1_HISTORY SELECT E.REF_ID, E.ACCOUNT_ID,
+           E.KIND, E.LEG, E.LEDGER, E.CURRENCY, E.AMOUNT, E.EVENT_DATE
+           FROM SYNTH.BA_ENTRY E WHERE E.EVENT_DATE<CURRENT DATE - 90
+           DAYS AND NOT EXISTS ( SELECT 1 FROM SYNTH.B1_HISTORY H WHERE
+           H.REF_ID=E.REF_ID AND H.ACCOUNT_ID=E.ACCOUNT_ID AND
+           H.KIND=E.KIND AND H.LEG=E.LEG)
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           EXEC SQL COMMIT END-EXEC.
+           IF SQLCODE NOT = ZERO
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+           END-IF.
+           GOBACK.

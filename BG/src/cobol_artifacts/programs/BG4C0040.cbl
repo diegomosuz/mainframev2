@@ -1,0 +1,51 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. BG4C0040.
+      *Compara saldo de cierre con contrapartida DEPOSITS acumulada;
+      *diferencia = saldo + suma contable.
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       EXEC SQL INCLUDE SQLCA END-EXEC.
+       01 WS-COUNT PIC S9(9) COMP-5.
+       01 WS-NET PIC S9(13)V99 COMP-3.
+       PROCEDURE DIVISION.
+           MOVE ZERO TO RETURN-CODE.
+           EXEC SQL
+             DELETE FROM SYNTH.BG_RECON WHERE RUN_DATE=CURRENT DATE
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           EXEC SQL
+             INSERT INTO SYNTH.BG_RECON SELECT CURRENT DATE,
+           A.ACCOUNT_ID, A.BALANCE+COALESCE( ( SELECT SUM( B.AMOUNT)
+           FROM SYNTH.BA_ENTRY B WHERE B.ACCOUNT_ID=A.ACCOUNT_ID AND
+           B.CURRENCY=A.CURRENCY AND B.LEDGER='DEPOSITS') , 0)  FROM
+           SYNTH.BG_ACCOUNT A
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           EXEC SQL
+             SELECT COUNT( *)  INTO :WS-COUNT FROM SYNTH.BG_RECON WHERE
+           RUN_DATE=CURRENT DATE AND DIFFERENCE<>0
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           DISPLAY "TOTAL=" WS-COUNT.
+           EXEC SQL COMMIT END-EXEC.
+           IF SQLCODE NOT = ZERO
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+           END-IF.
+           GOBACK.

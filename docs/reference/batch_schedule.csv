@@ -1,0 +1,28 @@
+app,key,job,program,depends_on,description
+AC,ac_auditdaily,ACJ0FU00,AC4C0010,,Cuenta eventos auditados del día.
+AC,ac_facreport,ACJ0FU01,AC4C0020,,Cuenta facultades activas.
+AI,ai_kycmonitor,AIJ0FU00,AI4C0010,,Reporta clientes activos cuyo KYC ha vencido.
+AI,ai_customerreport,AIJ0FU01,AI4C0020,,Cuenta clientes activos.
+AL,al_daily,ALJ0FU00,AL4C0010,,Cuenta eventos de monitoreo del día y totaliza importes.
+AL,al_listreport,ALJ0FU01,AL4C0020,,Cuenta clientes restringidos.
+AS,as_catalogreport,ASJ0FU00,AS4C0010,,Cuenta productos activos.
+AS,as_exposure,ASJ0FU01,AS4C0020,,"Totaliza sobregiro contractual de cuentas activas, no límite de catálogo."
+BG,bg_expire,BGJ0FU00,BG4C0010,,Libera retenciones anteriores al día hábil actual; actualiza suma retenida y estado en una sola transacción. Ventana batch exclusiva.
+AM,am_expire,AMJ0FU00,AM4C0010,bg_expire,Sincroniza compras pendientes cuyo hold fue liberado por BG. No consume ni contabiliza.
+AM,am_pending,AMJ0FU01,AM4C0020,am_expire,Cuenta compras pendientes y exposición.
+AP,ap_portfolio,APJ0FU00,AP4C0010,,Cuenta préstamos vigentes y suma capital pendiente.
+AP,ap_reconcile,APJ0FU01,AP4C0020,,"Reporta diferencias entre principal, pagos y saldo de préstamos."
+BG,bg_dormancy,BGJ0FU01,BG4C0020,bg_expire,Inactiva cuentas sin actividad por 365 días y sin retenciones; mantiene fondos.
+BG,bg_eod,BGJ0FU02,BG4C0030,bg_dormancy,Reconstruye snapshot de fecha actual para todas las cuentas. Reejecución idempotente.
+BA,ba_eod,BAJ0FU00,BA4C0010,bg_eod,"Calcula neto diario por moneda, debe ser cero; conserva resultado para auditoría."
+BG,bg_reconcile,BGJ0FU03,BG4C0040,ba_eod,Compara saldo de cierre con contrapartida DEPOSITS acumulada; diferencia = saldo + suma contable.
+BG,bg_extract,BGJ0FU04,BG4C0050,bg_eod,"Genera detalle persistente de movimientos para solicitudes pendientes y las completa; período completo hasta ejecución, no envío externo."
+BG,bg_holdrecon,BGJ0FU05,BG4C0060,bg_expire,Reporta discrepancias entre HELD y suma de retenciones activas.
+BA,ba_unbalanced,BAJ0FU01,BA4C0020,ba_eod,Cuenta referencias con número de partidas incorrecto o neto distinto de cero.
+B1,b1_archive,B1J0FU00,B14C0010,ba_eod,Replica partidas con antigüedad superior a 90 días sin purgar BA; evita duplicados.
+B1,b1_materialize,B1J0FU01,B14C0020,b1_archive,Genera detalle persistente de partidas históricas para solicitudes pendientes y las completa; la entrega por canal externo queda fuera de alcance.
+B1,b1_report,B1J0FU02,B14C0030,b1_archive,Reporta número de partidas y neto histórico. La entrega por canal externo queda fuera de alcance.
+BY,by_recon,BYJ0FU00,BY4C0010,bg_eod,Cuenta transferencias completadas sin sus dos movimientos BG correspondientes.
+BY,by_pending,BYJ0FU01,BY4C0020,,Cuenta transferencias en estado P; no reintenta débitos automáticamente.
+BK,bk_recon,BKJ0FU00,BK4C0010,bg_eod,Cuenta comprobantes de caja sin movimiento correlacionado BG.
+BK,bk_cash,BKJ0FU01,BK4C0020,,Cuenta cajas abiertas para control al fin de día.

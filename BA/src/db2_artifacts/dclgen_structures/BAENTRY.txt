@@ -1,0 +1,22 @@
+      *DCLGEN SINTETICO - BA_ENTRY
+       EXEC SQL
+        DECLARE SYNTH.BA_ENTRY TABLE (
+        REF_ID CHAR(24) NOT NULL,
+        ACCOUNT_ID CHAR(18) NOT NULL,
+        KIND CHAR(1) NOT NULL,
+        LEG CHAR(1) NOT NULL,
+        LEDGER CHAR(12) NOT NULL,
+        CURRENCY CHAR(3) NOT NULL,
+        AMOUNT DECIMAL(15,2) NOT NULL,
+        EVENT_DATE DATE NOT NULL
+        )
+       END-EXEC.
+       01 DCL-BA-ENTRY.
+          05 BA-REF-ID PIC X(24).
+          05 BA-ACCOUNT-ID PIC X(18).
+          05 BA-KIND PIC X(1).
+          05 BA-LEG PIC X(1).
+          05 BA-LEDGER PIC X(12).
+          05 BA-CURRENCY PIC X(3).
+          05 BA-AMOUNT PIC S9(13)V99 COMP-3.
+          05 BA-EVENT-DATE PIC X(10).

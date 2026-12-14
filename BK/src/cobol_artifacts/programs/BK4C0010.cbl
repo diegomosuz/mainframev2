@@ -1,0 +1,31 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. BK4C0010.
+      *Cuenta comprobantes de caja sin movimiento correlacionado BG.
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       EXEC SQL INCLUDE SQLCA END-EXEC.
+       01 WS-COUNT PIC S9(9) COMP-5.
+       01 WS-NET PIC S9(13)V99 COMP-3.
+       PROCEDURE DIVISION.
+           MOVE ZERO TO RETURN-CODE.
+           EXEC SQL
+             SELECT COUNT( *)  INTO :WS-COUNT FROM SYNTH.BK_CASHLOG C
+           WHERE NOT EXISTS ( SELECT 1 FROM SYNTH.BG_MOVEMENT M WHERE
+           M.REF_ID=C.REF_ID AND M.ACCOUNT_ID=C.ACCOUNT_ID AND
+           M.KIND=C.KIND AND M.AMOUNT=C.AMOUNT AND
+           M.CURRENCY=C.CURRENCY)
+           END-EXEC.
+           IF SQLCODE NOT = ZERO AND SQLCODE NOT = 100
+               DISPLAY "SQLCODE=" SQLCODE
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+               GOBACK
+           END-IF.
+           DISPLAY "TOTAL=" WS-COUNT.
+           EXEC SQL COMMIT END-EXEC.
+           IF SQLCODE NOT = ZERO
+               EXEC SQL ROLLBACK END-EXEC
+               MOVE 12 TO RETURN-CODE
+           END-IF.
+           GOBACK.

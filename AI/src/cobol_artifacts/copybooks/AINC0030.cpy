@@ -1,0 +1,2 @@
+      *PRE-FORMATO AI03: Renovar KYC
+       78 OP-AI03 VALUE "AI03".

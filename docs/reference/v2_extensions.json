@@ -1,0 +1,1704 @@
+{
+  "programs": [
+    {
+      "program": "AC2C0900",
+      "app": "AC",
+      "path": "AC/src/cobol_artifacts/programs/AC2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ACGTPOL",
+        "ACTCPOL"
+      ]
+    },
+    {
+      "program": "AC4C0900",
+      "app": "AC",
+      "path": "AC/src/cobol_artifacts/programs/AC4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ACGTPOL",
+        "ACTCPOL"
+      ]
+    },
+    {
+      "program": "AI2C0900",
+      "app": "AI",
+      "path": "AI/src/cobol_artifacts/programs/AI2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "AIGTPOL",
+        "AITCPOL"
+      ]
+    },
+    {
+      "program": "AI4C0900",
+      "app": "AI",
+      "path": "AI/src/cobol_artifacts/programs/AI4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "AIGTPOL",
+        "AITCPOL"
+      ]
+    },
+    {
+      "program": "AL2C0900",
+      "app": "AL",
+      "path": "AL/src/cobol_artifacts/programs/AL2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ALGTPOL",
+        "ALTCPOL"
+      ]
+    },
+    {
+      "program": "AL4C0900",
+      "app": "AL",
+      "path": "AL/src/cobol_artifacts/programs/AL4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ALGTPOL",
+        "ALTCPOL"
+      ]
+    },
+    {
+      "program": "AM2C0900",
+      "app": "AM",
+      "path": "AM/src/cobol_artifacts/programs/AM2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "AMGTPOL",
+        "AMTCPOL"
+      ]
+    },
+    {
+      "program": "AM4C0900",
+      "app": "AM",
+      "path": "AM/src/cobol_artifacts/programs/AM4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "AMGTPOL",
+        "AMTCPOL"
+      ]
+    },
+    {
+      "program": "AP2C0900",
+      "app": "AP",
+      "path": "AP/src/cobol_artifacts/programs/AP2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "APGTPOL",
+        "APTCPOL"
+      ]
+    },
+    {
+      "program": "AP4C0900",
+      "app": "AP",
+      "path": "AP/src/cobol_artifacts/programs/AP4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "APGTPOL",
+        "APTCPOL"
+      ]
+    },
+    {
+      "program": "AS2C0900",
+      "app": "AS",
+      "path": "AS/src/cobol_artifacts/programs/AS2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ASGTPOL",
+        "ASTCPOL"
+      ]
+    },
+    {
+      "program": "AS4C0900",
+      "app": "AS",
+      "path": "AS/src/cobol_artifacts/programs/AS4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ASGTPOL",
+        "ASTCPOL"
+      ]
+    },
+    {
+      "program": "B12C0900",
+      "app": "B1",
+      "path": "BA(1)/src/cobol_artifacts/programs/B12C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "B1GTPOL",
+        "B1TCPOL"
+      ]
+    },
+    {
+      "program": "B14C0900",
+      "app": "B1",
+      "path": "BA(1)/src/cobol_artifacts/programs/B14C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "B1GTPOL",
+        "B1TCPOL"
+      ]
+    },
+    {
+      "program": "BA2C0900",
+      "app": "BA",
+      "path": "BA/src/cobol_artifacts/programs/BA2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BAGTPOL",
+        "BATCPOL"
+      ]
+    },
+    {
+      "program": "BA4C0900",
+      "app": "BA",
+      "path": "BA/src/cobol_artifacts/programs/BA4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BAGTPOL",
+        "BATCPOL"
+      ]
+    },
+    {
+      "program": "BY2C0900",
+      "app": "BY",
+      "path": "BY/src/cobol_artifacts/programs/BY2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BYGTPOL",
+        "BYTCPOL"
+      ]
+    },
+    {
+      "program": "BY4C0900",
+      "app": "BY",
+      "path": "BY/src/cobol_artifacts/programs/BY4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BYGTPOL",
+        "BYTCPOL"
+      ]
+    },
+    {
+      "program": "BG2C0900",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BGGTPOL",
+        "BGTCPOL"
+      ]
+    },
+    {
+      "program": "BG4C0900",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BGGTPOL",
+        "BGTCPOL"
+      ]
+    },
+    {
+      "program": "BK2C0900",
+      "app": "BK",
+      "path": "BK/src/cobol_artifacts/programs/BK2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BKGTPOL",
+        "BKTCPOL"
+      ]
+    },
+    {
+      "program": "BK4C0900",
+      "app": "BK",
+      "path": "BK/src/cobol_artifacts/programs/BK4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BKGTPOL",
+        "BKTCPOL"
+      ]
+    },
+    {
+      "program": "BE2C0900",
+      "app": "BE",
+      "path": "BE/src/cobol_artifacts/programs/BE2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BEGTPOL",
+        "BETCPOL"
+      ]
+    },
+    {
+      "program": "BE4C0900",
+      "app": "BE",
+      "path": "BE/src/cobol_artifacts/programs/BE4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BEGTPOL",
+        "BETCPOL"
+      ]
+    },
+    {
+      "program": "BL2C0900",
+      "app": "BL",
+      "path": "BL/src/cobol_artifacts/programs/BL2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BLGTPOL",
+        "BLTCPOL"
+      ]
+    },
+    {
+      "program": "BL4C0900",
+      "app": "BL",
+      "path": "BL/src/cobol_artifacts/programs/BL4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BLGTPOL",
+        "BLTCPOL"
+      ]
+    },
+    {
+      "program": "BO2C0900",
+      "app": "BO",
+      "path": "BO/src/cobol_artifacts/programs/BO2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BOGTPOL",
+        "BOTCPOL"
+      ]
+    },
+    {
+      "program": "BO4C0900",
+      "app": "BO",
+      "path": "BO/src/cobol_artifacts/programs/BO4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BOGTPOL",
+        "BOTCPOL"
+      ]
+    },
+    {
+      "program": "BP2C0900",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BPGTPOL",
+        "BPTCPOL"
+      ]
+    },
+    {
+      "program": "BP4C0900",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BPGTPOL",
+        "BPTCPOL"
+      ]
+    },
+    {
+      "program": "BQ2C0900",
+      "app": "BQ",
+      "path": "BQ/src/cobol_artifacts/programs/BQ2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BQGTPOL",
+        "BQTCPOL"
+      ]
+    },
+    {
+      "program": "BQ4C0900",
+      "app": "BQ",
+      "path": "BQ/src/cobol_artifacts/programs/BQ4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BQGTPOL",
+        "BQTCPOL"
+      ]
+    },
+    {
+      "program": "BX2C0900",
+      "app": "BX",
+      "path": "BX/src/cobol_artifacts/programs/BX2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BXGTPOL",
+        "BXTCPOL"
+      ]
+    },
+    {
+      "program": "BX4C0900",
+      "app": "BX",
+      "path": "BX/src/cobol_artifacts/programs/BX4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BXGTPOL",
+        "BXTCPOL"
+      ]
+    },
+    {
+      "program": "PQ2C0900",
+      "app": "PQ",
+      "path": "PQ/src/cobol_artifacts/programs/PQ2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "PQGTPOL",
+        "PQTCPOL"
+      ]
+    },
+    {
+      "program": "PQ4C0900",
+      "app": "PQ",
+      "path": "PQ/src/cobol_artifacts/programs/PQ4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "PQGTPOL",
+        "PQTCPOL"
+      ]
+    },
+    {
+      "program": "YY2C0900",
+      "app": "YY",
+      "path": "YY/src/cobol_artifacts/programs/YY2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "YYGTPOL",
+        "YYTCPOL"
+      ]
+    },
+    {
+      "program": "YY4C0900",
+      "app": "YY",
+      "path": "YY/src/cobol_artifacts/programs/YY4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "YYGTPOL",
+        "YYTCPOL"
+      ]
+    },
+    {
+      "program": "BS2C0900",
+      "app": "BS",
+      "path": "BS/src/cobol_artifacts/programs/BS2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BSGTPOL",
+        "BSTCPOL"
+      ]
+    },
+    {
+      "program": "BS4C0900",
+      "app": "BS",
+      "path": "BS/src/cobol_artifacts/programs/BS4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BSGTPOL",
+        "BSTCPOL"
+      ]
+    },
+    {
+      "program": "BT2C0900",
+      "app": "BT",
+      "path": "BT(1)/src/cobol_artifacts/programs/BT2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BTGTPOL",
+        "BTTCPOL"
+      ]
+    },
+    {
+      "program": "BT4C0900",
+      "app": "BT",
+      "path": "BT(1)/src/cobol_artifacts/programs/BT4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "BTGTPOL",
+        "BTTCPOL"
+      ]
+    },
+    {
+      "program": "TC2C0900",
+      "app": "TC",
+      "path": "TC/src/cobol_artifacts/programs/TC2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "TCGTPOL",
+        "TCTCPOL"
+      ]
+    },
+    {
+      "program": "TC4C0900",
+      "app": "TC",
+      "path": "TC/src/cobol_artifacts/programs/TC4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "TCGTPOL",
+        "TCTCPOL"
+      ]
+    },
+    {
+      "program": "AR2C0900",
+      "app": "AR",
+      "path": "AR/src/cobol_artifacts/programs/AR2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ARGTPOL",
+        "ARTCPOL"
+      ]
+    },
+    {
+      "program": "AR4C0900",
+      "app": "AR",
+      "path": "AR/src/cobol_artifacts/programs/AR4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "ARGTPOL",
+        "ARTCPOL"
+      ]
+    },
+    {
+      "program": "QG2C0900",
+      "app": "QG",
+      "path": "QG/src/cobol_artifacts/programs/QG2C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "QGGTPOL",
+        "QGTCPOL"
+      ]
+    },
+    {
+      "program": "QG4C0900",
+      "app": "QG",
+      "path": "QG/src/cobol_artifacts/programs/QG4C0900.cbl",
+      "title": "Consulta de parametria de carga",
+      "description": "Consulta de parametria de carga",
+      "includes": [
+        "QGGTPOL",
+        "QGTCPOL"
+      ]
+    },
+    {
+      "program": "TC2C0010",
+      "app": "TC",
+      "path": "TC/src/cobol_artifacts/programs/TC2C0010.cbl",
+      "title": "Consulta vigencia tabla corporativa",
+      "description": "Consulta vigencia tabla corporativa",
+      "includes": [
+        "TCGTCORP",
+        "TCTCCORP"
+      ]
+    },
+    {
+      "program": "BL2C0010",
+      "app": "BL",
+      "path": "BL/src/cobol_artifacts/programs/BL2C0010.cbl",
+      "title": "Validar codigo, signo, importe y vigencia de OPS",
+      "description": "Validar codigo, signo, importe y vigencia de OPS",
+      "includes": [
+        "BLGTCOP",
+        "BLTCCOP"
+      ]
+    },
+    {
+      "program": "BQ2C0010",
+      "app": "BQ",
+      "path": "BQ/src/cobol_artifacts/programs/BQ2C0010.cbl",
+      "title": "Validar bloqueos y avisos activos para OPS",
+      "description": "Validar bloqueos y avisos activos para OPS",
+      "includes": [
+        "BQGTAVI",
+        "BQTCAVI"
+      ]
+    },
+    {
+      "program": "BQ2C0020",
+      "app": "BQ",
+      "path": "BQ/src/cobol_artifacts/programs/BQ2C0020.cbl",
+      "title": "Alta o levantamiento de bloqueo/aviso",
+      "description": "Alta o levantamiento de bloqueo/aviso",
+      "includes": [
+        "BQGTAVI",
+        "BQTCAVI"
+      ]
+    },
+    {
+      "program": "BQ2C0030",
+      "app": "BQ",
+      "path": "BQ/src/cobol_artifacts/programs/BQ2C0030.cbl",
+      "title": "Registrar cheque o anular cheque emitido",
+      "description": "Registrar cheque o anular cheque emitido",
+      "includes": [
+        "BQGTCHQ",
+        "BQTCCHQ"
+      ]
+    },
+    {
+      "program": "PQ2C0010",
+      "app": "PQ",
+      "path": "PQ/src/cobol_artifacts/programs/PQ2C0010.cbl",
+      "title": "Elegibilidad y vinculacion de paquete de productos",
+      "description": "Elegibilidad y vinculacion de paquete de productos",
+      "includes": [
+        "PQGTPAQ",
+        "PQTCPAQ",
+        "PQGTMEM",
+        "PQTCMEM"
+      ]
+    },
+    {
+      "program": "YY2C0010",
+      "app": "YY",
+      "path": "YY/src/cobol_artifacts/programs/YY2C0010.cbl",
+      "title": "Crear, asignar o finalizar tarea de cuentas",
+      "description": "Crear, asignar o finalizar tarea de cuentas",
+      "includes": [
+        "YYGTTAR",
+        "YYTCTAR"
+      ]
+    },
+    {
+      "program": "BX2C0010",
+      "app": "BX",
+      "path": "BX/src/cobol_artifacts/programs/BX2C0010.cbl",
+      "title": "Alta de incidencia y resolucion manual",
+      "description": "Alta de incidencia y resolucion manual",
+      "includes": [
+        "BXGTINC",
+        "BXTCINC"
+      ]
+    },
+    {
+      "program": "AR2C0999",
+      "app": "AR",
+      "path": "AR/src/cobol_artifacts/programs/AR2C0999.cbl",
+      "title": "Registro error controlado posterior al rollback",
+      "description": "Registro error controlado posterior al rollback",
+      "includes": [
+        "ARGTERR",
+        "ARTCERR"
+      ]
+    },
+    {
+      "program": "BO2C0010",
+      "app": "BO",
+      "path": "BO/src/cobol_artifacts/programs/BO2C0010.cbl",
+      "title": "Impactar OPS sobre cuentas en UOW del lanzador",
+      "description": "Impactar OPS sobre cuentas en UOW del lanzador",
+      "includes": []
+    },
+    {
+      "program": "BP2C0010",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP2C0010.cbl",
+      "title": "Lanzar OPS: validar, reservar referencia e impactar",
+      "description": "Lanzar OPS: validar, reservar referencia e impactar",
+      "includes": [
+        "BPGTOPS",
+        "BPTCOPS"
+      ]
+    },
+    {
+      "program": "BP1C0010",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP1C0010.cbl",
+      "title": "Frontera OPS: confirmar o revertir y abrir incidencia",
+      "description": "Frontera OPS: confirmar o revertir y abrir incidencia",
+      "includes": []
+    },
+    {
+      "program": "BG2C0510",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0510.cbl",
+      "title": "Alta ampliada y activacion de cuenta - caso sintetico",
+      "description": "Alta ampliada y activacion de cuenta - caso sintetico",
+      "includes": [
+        "QGGTCCT",
+        "QGTCCCT",
+        "BGGTGRC",
+        "BGTCGRC"
+      ]
+    },
+    {
+      "program": "BG1C0510",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG1C0510.cbl",
+      "title": "Frontera de alta ampliada: UOW y error controlado",
+      "description": "Frontera de alta ampliada: UOW y error controlado",
+      "includes": []
+    },
+    {
+      "program": "BG1C0430",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG1C0430.cbl",
+      "title": "Conversion identificador legacy a cuenta Altamira",
+      "description": "Conversion identificador legacy a cuenta Altamira",
+      "includes": []
+    },
+    {
+      "program": "BE2C0010",
+      "app": "BE",
+      "path": "BE/src/cobol_artifacts/programs/BE2C0010.cbl",
+      "title": "Liquidar compra de titulos con debito en cuenta",
+      "description": "Liquidar compra de titulos con debito en cuenta",
+      "includes": [
+        "BEGTPOS",
+        "BETCPOS"
+      ]
+    },
+    {
+      "program": "BE2C0020",
+      "app": "BE",
+      "path": "BE/src/cobol_artifacts/programs/BE2C0020.cbl",
+      "title": "Consultar posicion de titulos",
+      "description": "Consultar posicion de titulos",
+      "includes": [
+        "BEGTPOS",
+        "BETCPOS"
+      ]
+    },
+    {
+      "program": "BS4C0010",
+      "app": "BS",
+      "path": "BS/src/cobol_artifacts/programs/BS4C0010.cbl",
+      "title": "Calcular exposicion simplificada de sobregiro",
+      "description": "Calcular exposicion simplificada de sobregiro",
+      "includes": [
+        "BSGTEXP",
+        "BSTCEXP"
+      ]
+    },
+    {
+      "program": "BT1C0010",
+      "app": "BT",
+      "path": "BT(1)/src/cobol_artifacts/programs/BT1C0010.cbl",
+      "title": "Consulta telefonica de saldo mediante cuentas",
+      "description": "Consulta telefonica de saldo mediante cuentas",
+      "includes": []
+    },
+    {
+      "program": "BT1C0020",
+      "app": "BT",
+      "path": "BT(1)/src/cobol_artifacts/programs/BT1C0020.cbl",
+      "title": "Orden telefonica: usa lanzador OPS como frontera",
+      "description": "Orden telefonica: usa lanzador OPS como frontera",
+      "includes": []
+    },
+    {
+      "program": "BG4CTR10",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG4CTR10.cbl",
+      "title": "Generacion de OPS de traspasos por cursor DB2",
+      "description": "Generacion de OPS de traspasos por cursor DB2",
+      "includes": [
+        "BGGTVTP",
+        "BGTCVTP"
+      ]
+    },
+    {
+      "program": "BP3C0010",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP3C0010.cbl",
+      "title": "Validacion secuencial de fichero OPS batch",
+      "description": "Validacion secuencial de fichero OPS batch",
+      "includes": []
+    },
+    {
+      "program": "BP4C0010",
+      "app": "BP",
+      "path": "BP/src/cobol_artifacts/programs/BP4C0010.cbl",
+      "title": "Cargar OPS validadas como pendientes para lanzamiento",
+      "description": "Cargar OPS validadas como pendientes para lanzamiento",
+      "includes": [
+        "BPGTOPS",
+        "BPTCOPS"
+      ]
+    },
+    {
+      "program": "BO4C0010",
+      "app": "BO",
+      "path": "BO/src/cobol_artifacts/programs/BO4C0010.cbl",
+      "title": "Impactacion batch de traspasos pendientes con partida doble",
+      "description": "Impactacion batch de traspasos pendientes con partida doble",
+      "includes": [
+        "BPGTOPS",
+        "BPTCOPS",
+        "BGGTVTP",
+        "BGTCVTP"
+      ]
+    },
+    {
+      "program": "BG2C0430",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0430.cbl",
+      "title": "Consultar equivalencia legacy y estado de cuenta",
+      "description": "Consultar equivalencia legacy y estado de cuenta",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0460",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0460.cbl",
+      "title": "Consultar saldo retenido y disponible",
+      "description": "Consultar saldo retenido y disponible",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0470",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0470.cbl",
+      "title": "Consultar fecha de apertura y estado",
+      "description": "Consultar fecha de apertura y estado",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0480",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0480.cbl",
+      "title": "Consultar total de debitos del dia",
+      "description": "Consultar total de debitos del dia",
+      "includes": [
+        "BGMOVEME"
+      ]
+    },
+    {
+      "program": "BG2C0490",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0490.cbl",
+      "title": "Consultar producto de la cuenta",
+      "description": "Consultar producto de la cuenta",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0500",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0500.cbl",
+      "title": "Consultar sobregiro contractual y saldo contable",
+      "description": "Consultar sobregiro contractual y saldo contable",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0520",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0520.cbl",
+      "title": "Consultar titular principal",
+      "description": "Consultar titular principal",
+      "includes": [
+        "BGACCOUN"
+      ]
+    },
+    {
+      "program": "BG2C0530",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0530.cbl",
+      "title": "Contar cotitulares activos",
+      "description": "Contar cotitulares activos",
+      "includes": [
+        "BGOWNER"
+      ]
+    },
+    {
+      "program": "BG2C0550",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0550.cbl",
+      "title": "Consultar datos auxiliares de alta",
+      "description": "Consultar datos auxiliares de alta",
+      "includes": [
+        "BGGTGRC",
+        "BGTCGRC"
+      ]
+    },
+    {
+      "program": "BG2C0560",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0560.cbl",
+      "title": "Consultar comisiones del producto",
+      "description": "Consultar comisiones del producto",
+      "includes": [
+        "ASPRODUC"
+      ]
+    },
+    {
+      "program": "BG2C0570",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0570.cbl",
+      "title": "Contar avisos activos de chequeras",
+      "description": "Contar avisos activos de chequeras",
+      "includes": [
+        "BQGTAVI",
+        "BQTCAVI"
+      ]
+    },
+    {
+      "program": "BG2C0580",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0580.cbl",
+      "title": "Consultar incidencias pendientes de cuenta",
+      "description": "Consultar incidencias pendientes de cuenta",
+      "includes": [
+        "BXGTINC",
+        "BXTCINC"
+      ]
+    },
+    {
+      "program": "BG2C0610",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0610.cbl",
+      "title": "Consultar cantidad de paquetes activos",
+      "description": "Consultar cantidad de paquetes activos",
+      "includes": [
+        "PQGTMEM",
+        "PQTCMEM"
+      ]
+    },
+    {
+      "program": "BG2C0620",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0620.cbl",
+      "title": "Consultar tareas pendientes de cuenta",
+      "description": "Consultar tareas pendientes de cuenta",
+      "includes": [
+        "YYGTTAR",
+        "YYTCTAR"
+      ]
+    },
+    {
+      "program": "BG2C0630",
+      "app": "BG",
+      "path": "BG/src/cobol_artifacts/programs/BG2C0630.cbl",
+      "title": "Programar traspaso futuro o cancelar pendiente",
+      "description": "Programar traspaso futuro o cancelar pendiente",
+      "includes": [
+        "BGGTVTP",
+        "BGTCVTP"
+      ]
+    }
+  ],
+  "copybooks": [
+    "ARNC0100",
+    "ARNC0200",
+    "BGNCOP01",
+    "BGNCCONV"
+  ],
+  "tables": [
+    {
+      "owner": "AC",
+      "table": "AC_POLICY",
+      "declare": "ACGTPOL",
+      "host": "ACTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AC_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AC002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AC002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AI",
+      "table": "AI_POLICY",
+      "declare": "AIGTPOL",
+      "host": "AITCPOL",
+      "ddl": "CREATE TABLE SYNTH.AI_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AI002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AI002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AL",
+      "table": "AL_POLICY",
+      "declare": "ALGTPOL",
+      "host": "ALTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AL_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AL002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AL002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AM",
+      "table": "AM_POLICY",
+      "declare": "AMGTPOL",
+      "host": "AMTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AM_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AM002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AM002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AP",
+      "table": "AP_POLICY",
+      "declare": "APGTPOL",
+      "host": "APTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AP_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AP002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AP002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AS",
+      "table": "AS_POLICY",
+      "declare": "ASGTPOL",
+      "host": "ASTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AS_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AS002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AS002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "B1",
+      "table": "B1_POLICY",
+      "declare": "B1GTPOL",
+      "host": "B1TCPOL",
+      "ddl": "CREATE TABLE SYNTH.B1_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "B1002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "B1002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BA",
+      "table": "BA_POLICY",
+      "declare": "BAGTPOL",
+      "host": "BATCPOL",
+      "ddl": "CREATE TABLE SYNTH.BA_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BA002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BA002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BY",
+      "table": "BY_POLICY",
+      "declare": "BYGTPOL",
+      "host": "BYTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BY_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BY002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BY002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BG",
+      "table": "BG_POLICY",
+      "declare": "BGGTPOL",
+      "host": "BGTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BG_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BG002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BG002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BK",
+      "table": "BK_POLICY",
+      "declare": "BKGTPOL",
+      "host": "BKTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BK_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BK002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BK002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BE",
+      "table": "BE_POLICY",
+      "declare": "BEGTPOL",
+      "host": "BETCPOL",
+      "ddl": "CREATE TABLE SYNTH.BE_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BE002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BE002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BL",
+      "table": "BL_POLICY",
+      "declare": "BLGTPOL",
+      "host": "BLTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BL_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BL002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BL002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BO",
+      "table": "BO_POLICY",
+      "declare": "BOGTPOL",
+      "host": "BOTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BO_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BO002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BO002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BP",
+      "table": "BP_POLICY",
+      "declare": "BPGTPOL",
+      "host": "BPTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BP_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BP002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BP002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BQ",
+      "table": "BQ_POLICY",
+      "declare": "BQGTPOL",
+      "host": "BQTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BQ_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BQ002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BQ002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BX",
+      "table": "BX_POLICY",
+      "declare": "BXGTPOL",
+      "host": "BXTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BX_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BX002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BX002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "PQ",
+      "table": "PQ_POLICY",
+      "declare": "PQGTPOL",
+      "host": "PQTCPOL",
+      "ddl": "CREATE TABLE SYNTH.PQ_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "PQ002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "PQ002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "YY",
+      "table": "YY_POLICY",
+      "declare": "YYGTPOL",
+      "host": "YYTCPOL",
+      "ddl": "CREATE TABLE SYNTH.YY_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "YY002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "YY002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BS",
+      "table": "BS_POLICY",
+      "declare": "BSGTPOL",
+      "host": "BSTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BS_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BS002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BS002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "BT",
+      "table": "BT_POLICY",
+      "declare": "BTGTPOL",
+      "host": "BTTCPOL",
+      "ddl": "CREATE TABLE SYNTH.BT_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "BT002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "BT002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "TC",
+      "table": "TC_POLICY",
+      "declare": "TCGTPOL",
+      "host": "TCTCPOL",
+      "ddl": "CREATE TABLE SYNTH.TC_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "TC002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "TC002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "AR",
+      "table": "AR_POLICY",
+      "declare": "ARGTPOL",
+      "host": "ARTCPOL",
+      "ddl": "CREATE TABLE SYNTH.AR_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "AR002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "AR002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "QG",
+      "table": "QG_POLICY",
+      "declare": "QGGTPOL",
+      "host": "QGTCPOL",
+      "ddl": "CREATE TABLE SYNTH.QG_POLICY (\n  POLICY_ID CHAR(8) NOT NULL,\n  SEGMENT SMALLINT NOT NULL,\n  MINIMUM DECIMAL(15,2) NOT NULL,\n  MAXIMUM DECIMAL(15,2) NOT NULL,\n  RATE DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (POLICY_ID, SEGMENT)\n);\n",
+      "seed": [
+        [
+          "QG002000",
+          1,
+          0,
+          100000,
+          0.01
+        ],
+        [
+          "QG002000",
+          2,
+          0,
+          100000,
+          0.015
+        ]
+      ]
+    },
+    {
+      "owner": "TC",
+      "table": "TC_CORP",
+      "declare": "TCGTCORP",
+      "host": "TCTCCORP",
+      "ddl": "CREATE TABLE SYNTH.TC_CORP (\n  TABLE_ID CHAR(4) NOT NULL,\n  CODE CHAR(6) NOT NULL,\n  VALUE_TEXT CHAR(16) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  START_DATE DATE NOT NULL,\n  END_DATE DATE NOT NULL,\n  PRIMARY KEY (TABLE_ID, CODE)\n);\n",
+      "seed": [
+        [
+          "0563",
+          "BG01",
+          "HABILITADO",
+          "A",
+          "2020-01-01",
+          "2099-12-31"
+        ],
+        [
+          "0219",
+          "AH0001",
+          "PERMITIDO",
+          "A",
+          "2020-01-01",
+          "2099-12-31"
+        ],
+        [
+          "0219",
+          "CC0001",
+          "PERMITIDO",
+          "A",
+          "2020-01-01",
+          "2099-12-31"
+        ],
+        [
+          "0219",
+          "IN0001",
+          "DENEGADO",
+          "A",
+          "2020-01-01",
+          "2099-12-31"
+        ]
+      ]
+    },
+    {
+      "owner": "BL",
+      "table": "BL_OPCODE",
+      "declare": "BLGTCOP",
+      "host": "BLTCCOP",
+      "ddl": "CREATE TABLE SYNTH.BL_OPCODE (\n  CODE CHAR(6) NOT NULL,\n  KIND CHAR(1) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  MIN_AMOUNT DECIMAL(15,2) NOT NULL,\n  MAX_AMOUNT DECIMAL(15,2) NOT NULL,\n  CHANNEL CHAR(1) NOT NULL,\n  PRIMARY KEY (CODE)\n);\n",
+      "seed": [
+        [
+          "DEBITO",
+          "D",
+          "A",
+          0.01,
+          50000,
+          "S"
+        ],
+        [
+          "CREDIT",
+          "C",
+          "A",
+          0.01,
+          100000,
+          "S"
+        ],
+        [
+          "TRASPA",
+          "T",
+          "A",
+          0.01,
+          50000,
+          "S"
+        ]
+      ]
+    },
+    {
+      "owner": "BQ",
+      "table": "BQ_NOTICE",
+      "declare": "BQGTAVI",
+      "host": "BQTCAVI",
+      "ddl": "CREATE TABLE SYNTH.BQ_NOTICE (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  NOTICE_ID CHAR(24) NOT NULL,\n  KIND CHAR(1) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  EXPIRY DATE NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID, NOTICE_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BQ",
+      "table": "BQ_CHEQUE",
+      "declare": "BQGTCHQ",
+      "host": "BQTCCHQ",
+      "ddl": "CREATE TABLE SYNTH.BQ_CHEQUE (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  CHEQUE_ID CHAR(24) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  ISSUE_DATE DATE NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID, CHEQUE_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "PQ",
+      "table": "PQ_PACKAGE",
+      "declare": "PQGTPAQ",
+      "host": "PQTCPAQ",
+      "ddl": "CREATE TABLE SYNTH.PQ_PACKAGE (\n  PACKAGE_ID CHAR(6) NOT NULL,\n  PRODUCT_ID CHAR(6) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  DISCOUNT DECIMAL(7,4) NOT NULL,\n  PRIMARY KEY (PACKAGE_ID, PRODUCT_ID)\n);\n",
+      "seed": [
+        [
+          "PK0001",
+          "AH0001",
+          "A",
+          0.1
+        ],
+        [
+          "PK0001",
+          "CC0001",
+          "A",
+          0.05
+        ]
+      ]
+    },
+    {
+      "owner": "PQ",
+      "table": "PQ_MEMBER",
+      "declare": "PQGTMEM",
+      "host": "PQTCMEM",
+      "ddl": "CREATE TABLE SYNTH.PQ_MEMBER (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  PACKAGE_ID CHAR(6) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  START_DATE DATE NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID, PACKAGE_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "YY",
+      "table": "YY_TASK",
+      "declare": "YYGTTAR",
+      "host": "YYTCTAR",
+      "ddl": "CREATE TABLE SYNTH.YY_TASK (\n  TASK_ID CHAR(24) NOT NULL,\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  CODE CHAR(6) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  OWNER_ID CHAR(8) NOT NULL,\n  OPEN_DATE DATE NOT NULL,\n  PRIMARY KEY (TASK_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BX",
+      "table": "BX_INCIDENT",
+      "declare": "BXGTINC",
+      "host": "BXTCINC",
+      "ddl": "CREATE TABLE SYNTH.BX_INCIDENT (\n  REF_ID CHAR(24) NOT NULL,\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  REASON CHAR(6) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  OPEN_DATE DATE NOT NULL,\n  PRIMARY KEY (REF_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "AR",
+      "table": "AR_ERROR",
+      "declare": "ARGTERR",
+      "host": "ARTCERR",
+      "ddl": "CREATE TABLE SYNTH.AR_ERROR (\n  REF_ID CHAR(24) NOT NULL,\n  PROGRAM_ID CHAR(8) NOT NULL,\n  ERROR_CODE CHAR(6) NOT NULL,\n  ERROR_DATE DATE NOT NULL,\n  PRIMARY KEY (REF_ID, PROGRAM_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BP",
+      "table": "BP_OPERATION",
+      "declare": "BPGTOPS",
+      "host": "BPTCOPS",
+      "ddl": "CREATE TABLE SYNTH.BP_OPERATION (\n  REF_ID CHAR(24) NOT NULL,\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  TARGET_ID CHAR(18) NOT NULL,\n  CODE CHAR(6) NOT NULL,\n  CURRENCY CHAR(3) NOT NULL,\n  AMOUNT DECIMAL(15,2) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  EVENT_DATE DATE NOT NULL,\n  PRIMARY KEY (REF_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "QG",
+      "table": "QGDTCCT",
+      "declare": "QGGTCCT",
+      "host": "QGTCCCT",
+      "ddl": "CREATE TABLE SYNTH.QGDTCCT (\n  CUSTOMER_ID CHAR(12) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  SEGMENT CHAR(6) NOT NULL,\n  PRIMARY KEY (CUSTOMER_ID)\n);\n",
+      "seed": [
+        [
+          "CLI000000001",
+          "A",
+          "RETAIL"
+        ],
+        [
+          "CLI000000002",
+          "A",
+          "RETAIL"
+        ],
+        [
+          "CLI000000005",
+          "A",
+          "PYME"
+        ]
+      ]
+    },
+    {
+      "owner": "BG",
+      "table": "BGDTGRC",
+      "declare": "BGGTGRC",
+      "host": "BGTCGRC",
+      "ddl": "CREATE TABLE SYNTH.BGDTGRC (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  CUSTOMER_ID CHAR(12) NOT NULL,\n  SEGMENT CHAR(6) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  EVENT_DATE DATE NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BE",
+      "table": "BE_POSITION",
+      "declare": "BEGTPOS",
+      "host": "BETCPOS",
+      "ddl": "CREATE TABLE SYNTH.BE_POSITION (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  SECURITY_ID CHAR(6) NOT NULL,\n  QUANTITY DECIMAL(15,2) NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID, SECURITY_ID)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BS",
+      "table": "BS_EXPOSURE",
+      "declare": "BSGTEXP",
+      "host": "BSTCEXP",
+      "ddl": "CREATE TABLE SYNTH.BS_EXPOSURE (\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  EXPOSURE DECIMAL(15,2) NOT NULL,\n  WEIGHT DECIMAL(7,4) NOT NULL,\n  ASOF_DATE DATE NOT NULL,\n  PRIMARY KEY (ACCOUNT_ID, ASOF_DATE)\n);\n",
+      "seed": []
+    },
+    {
+      "owner": "BG",
+      "table": "BGDTVTP",
+      "declare": "BGGTVTP",
+      "host": "BGTCVTP",
+      "ddl": "CREATE TABLE SYNTH.BGDTVTP (\n  REF_ID CHAR(24) NOT NULL,\n  ACCOUNT_ID CHAR(18) NOT NULL,\n  TARGET_ID CHAR(18) NOT NULL,\n  CURRENCY CHAR(3) NOT NULL,\n  AMOUNT DECIMAL(15,2) NOT NULL,\n  CODE CHAR(6) NOT NULL,\n  VALUE_DATE DATE NOT NULL,\n  STATE CHAR(1) NOT NULL,\n  PRIMARY KEY (REF_ID)\n);\n",
+      "seed": []
+    }
+  ]
+}

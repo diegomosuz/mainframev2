@@ -1,0 +1,65 @@
+{
+  "format": "LAB_NORMALIZED_NOT_VENDOR_EXPORT",
+  "version": "2026-12-14",
+  "variables": {
+    "DAT1": "261214",
+    "ORDER": "000001",
+    "SSID": "DSN1"
+  },
+  "jobs": [
+    {
+      "job": "BGJE0020",
+      "predecessors": [],
+      "datasets": [
+        "BG.VTP.D&DATE",
+        "BG.OPSTRAPO.D&DATE"
+      ],
+      "max_rc": 4,
+      "condition": "ALL_OK",
+      "run_window": "EOD"
+    },
+    {
+      "job": "BPJE0020",
+      "predecessors": [
+        "BGJE0020"
+      ],
+      "datasets": [
+        "BP.VALOPS.D&DATE",
+        "BX.INCOPS.D&DATE"
+      ],
+      "max_rc": 4,
+      "condition": "ALL_OK",
+      "run_window": "EOD"
+    },
+    {
+      "job": "BOJE0020",
+      "predecessors": [
+        "BPJE0020"
+      ],
+      "datasets": [],
+      "max_rc": 4,
+      "condition": "ALL_OK",
+      "run_window": "EOD"
+    },
+    {
+      "job": "BG615A3",
+      "predecessors": [
+        "BOJE0020"
+      ],
+      "datasets": [],
+      "max_rc": 4,
+      "condition": "ALL_OK",
+      "run_window": "EOD"
+    },
+    {
+      "job": "BSJE0010",
+      "predecessors": [
+        "BG615A3"
+      ],
+      "datasets": [],
+      "max_rc": 4,
+      "condition": "ALL_OK",
+      "run_window": "EOD"
+    }
+  ]
+}

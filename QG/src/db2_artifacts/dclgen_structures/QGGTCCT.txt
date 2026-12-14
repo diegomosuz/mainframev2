@@ -1,0 +1,8 @@
+      *DECLARE DB2 SINTETICO                                            00000010
+       EXEC SQL                                                         00000020
+        DECLARE SYNTH.QGDTCCT TABLE (                                   00000030
+         CUSTOMER_ID CHAR(12) NOT NULL,                                 00000040
+         STATE CHAR(1) NOT NULL,                                        00000050
+         SEGMENT CHAR(6) NOT NULL                                       00000060
+        )                                                               00000070
+       END-EXEC.                                                        00000080

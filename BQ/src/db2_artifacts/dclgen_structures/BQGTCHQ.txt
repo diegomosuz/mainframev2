@@ -1,0 +1,9 @@
+      *DECLARE DB2 SINTETICO                                            00000010
+       EXEC SQL                                                         00000020
+        DECLARE SYNTH.BQ_CHEQUE TABLE (                                 00000030
+         ACCOUNT_ID CHAR(18) NOT NULL,                                  00000040
+         CHEQUE_ID CHAR(24) NOT NULL,                                   00000050
+         STATE CHAR(1) NOT NULL,                                        00000060
+         ISSUE_DATE DATE NOT NULL                                       00000070
+        )                                                               00000080
+       END-EXEC.                                                        00000090

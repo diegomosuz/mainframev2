@@ -1,0 +1,6 @@
+*.cbl text eol=lf
+*.cpy text eol=lf
+*.jcl text eol=lf
+*.bms text eol=lf
+*.sql text eol=lf
+*.xlsx binary

@@ -1,0 +1,3 @@
+       01 WS-CICS-STATUS.
+          05 WS-RESP PIC S9(9) COMP.
+          05 WS-RESP2 PIC S9(9) COMP.

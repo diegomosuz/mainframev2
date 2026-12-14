@@ -1,0 +1,16 @@
+      *DCLGEN SINTETICO - BG_HOLD
+       EXEC SQL
+        DECLARE SYNTH.BG_HOLD TABLE (
+        REF_ID CHAR(24) NOT NULL,
+        ACCOUNT_ID CHAR(18) NOT NULL,
+        AMOUNT DECIMAL(15,2) NOT NULL,
+        STATE CHAR(1) NOT NULL,
+        EXPIRY DATE NOT NULL
+        )
+       END-EXEC.
+       01 DCL-BG-HOLD.
+          05 BG-REF-ID PIC X(24).
+          05 BG-ACCOUNT-ID PIC X(18).
+          05 BG-AMOUNT PIC S9(13)V99 COMP-3.
+          05 BG-STATE PIC X(1).
+          05 BG-EXPIRY PIC X(10).
